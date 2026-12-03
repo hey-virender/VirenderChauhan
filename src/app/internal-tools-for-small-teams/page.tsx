@@ -185,7 +185,7 @@ export default function Page() {
             </button>
           </Link>
 
-          <Link href="/">
+          <Link href="/#contact">
             <button className="rounded-lg border border-emerald-400/40 px-5 py-2 text-base font-medium text-emerald-400 transition hover:bg-emerald-400/10">
               Contact Me
             </button>
@@ -206,7 +206,7 @@ export default function Page() {
         </p>
         <div className="pt-4 font-semibold text-lg flex flex-wrap gap-4 mx-auto justify-center">
           {/* PRIMARY CTA */}
-          <Link href="/">
+          <Link href="/#contact">
             <button
               className="
       rounded-md
@@ -227,7 +227,7 @@ export default function Page() {
             </button>
           </Link>
           {/* SECONDARY CTA */}
-          <Link href="/#contact">
+          <Link href="/#projects">
             <button
               className="
       rounded-md

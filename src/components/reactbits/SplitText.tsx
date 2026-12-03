@@ -30,7 +30,7 @@ const SplitText: React.FC<SplitTextProps> = ({
     const words = text.split(' ').map(word => word.split(''));
     const letters = words.flat();
     const [inView, setInView] = useState(false);
-    const ref = useRef<HTMLParagraphElement>(null);
+    const ref = useRef<HTMLHeadingElement>(null);
     const animatedCount = useRef(0);
 
     useEffect(() => {
@@ -72,8 +72,9 @@ const SplitText: React.FC<SplitTextProps> = ({
     );
 
     return (
-        <p
+        <h2
             ref={ref}
+            aria-label={text}
             className={`split-parent overflow-hidden inline ${className}`}
             style={{ textAlign, whiteSpace: 'normal', wordWrap: 'break-word' }}
         >
@@ -97,7 +98,7 @@ const SplitText: React.FC<SplitTextProps> = ({
                     <span style={{ display: 'inline-block', width: '0.3em' }}>&nbsp;</span>
                 </span>
             ))}
-        </p>
+        </h2>
     );
 };
 
