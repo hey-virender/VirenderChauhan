@@ -23,6 +23,7 @@ export const Footer = () => {
               <Link
                 href={link.url}
                 target="_blank"
+                rel="noopener noreferrer"
                 key={link.title}
                 className="inline-flex items-center gap-1.5 z-10 cursor-pointer"
               >

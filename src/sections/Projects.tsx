@@ -26,6 +26,7 @@ const portfolioProjects = [
           "Outcome: free property listings, live in-app messaging, and type-safe REST APIs validated with Zod.",
       },
     ],
+    slug: "do-rent",
     repoLink: "https://github.com/hey-virender/do-rent",
     link: "https://do-rent.vercel.app",
     image: dorentImage,
@@ -47,6 +48,7 @@ const portfolioProjects = [
         title: "Outcome: paste a list, get a playlist — no manual searching.",
       },
     ],
+    slug: "playpaste",
     repoLink: "https://github.com/hey-virender/Playpaste",
     link: "",
     image: playPasteImage,
@@ -70,6 +72,7 @@ const portfolioProjects = [
           "Outcome: a voice-based mock interview platform with live AI conversation and instant, structured feedback.",
       },
     ],
+    slug: "prepwise",
     repoLink: "https://github.com/hey-virender/prepwise",
     link: "",
     image: prepwiseImage,
@@ -104,7 +107,9 @@ export const ProjectsSection = () => {
                   </div>
 
                   <h3 className="font-serif text-2xl mt-2 md:mt-5 md:text-4xl">
-                    {project.title}
+                    <Link href={`/projects/${project.slug}`} className="hover:text-emerald-300 transition">
+                      {project.title}
+                    </Link>
                   </h3>
                   <hr className="border-t-2 border-white/5 mt-4 md:mt-5" />
                   <ul className="flex flex-col gap-4 mt-4 md:mt-5">
@@ -119,21 +124,28 @@ export const ProjectsSection = () => {
                     ))}
                   </ul>
 
-                  <div className="flex gap-4">
-                    <Link target="_blank" href={project.repoLink}>
+                  <div className="flex flex-wrap gap-x-4">
+                    <Link target="_blank" rel="noopener noreferrer" href={project.repoLink}>
                       <button className="bg-white text-gray-950 h-12 w-full md:w-auto px-8 rounded-xl font-semibold inline-flex justify-center items-center gap-2 mt-8 ">
                         <span>Visit Repository</span>
                         <ArrowUpRight className="size-4" />
                       </button>
                     </Link>
                     {project?.link && (
-                      <Link target="_blank" href={project.link}>
+                      <Link target="_blank" rel="noopener noreferrer" href={project.link}>
                         <button className="bg-white text-gray-950 h-12 w-full md:w-auto px-8 rounded-xl font-semibold inline-flex justify-center items-center gap-2 mt-8 ">
                           <span>Visit</span>
                           <ArrowUpRight className="size-4" />
                         </button>
                       </Link>
                     )}
+                    <Link
+                      href={`/projects/${project.slug}`}
+                      className="h-12 w-full md:w-auto px-8 rounded-xl font-semibold inline-flex justify-center items-center gap-2 mt-8 border border-white/15 hover:border-white transition-all duration-300"
+                    >
+                      <span>Read case study</span>
+                      <ArrowUpRight className="size-4" />
+                    </Link>
                   </div>
                 </div>
                 <div className="relative lg:w=auto lg:max-w-none">
