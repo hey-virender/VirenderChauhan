@@ -28,9 +28,16 @@ import complexityIcon from "@/assets/icons/complexity.png";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Internal Tools for Small Teams | Simple Custom Web Apps",
+  title: { absolute: "Internal Tools for Small Teams | Simple Custom Web Apps" },
   description:
     "I build simple internal web tools for small teams to replace Excel, WhatsApp, and manual tracking with a single, clear system.",
+  alternates: { canonical: "/internal-tools-for-small-teams" },
+  openGraph: {
+    url: "/internal-tools-for-small-teams",
+    title: "Internal Tools for Small Teams",
+    description: "Replace Excel and WhatsApp tracking with one simple web app built for your team.",
+    images: [{ url: "/og.png", width: 1200, height: 630 }],
+  },
 };
 
 const problems = [
